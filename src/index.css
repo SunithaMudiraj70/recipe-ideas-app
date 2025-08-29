@@ -1,0 +1,7 @@
+/* Tailwind base */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: smooth font rendering */
+html, body, #root { height: 100%; }
